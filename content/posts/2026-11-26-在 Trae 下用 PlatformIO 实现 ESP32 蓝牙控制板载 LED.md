@@ -57,7 +57,7 @@ board_build.partitions = huge_app.csv
   
 ### 步骤 3：编写 BLE 程序
 
-核心结构与关键代码（完整代码见 `src/main.cpp`）：
+核心结构与关键代码：
 
 ```cpp
 #include <BLEDevice.h>

@@ -1,6 +1,6 @@
 ---
 title: "ESP32-Airplay工作日志和总结"
-date: 2026-12-9
+date: 2026-12-09  
 weight: 7
 draft: false
 author: "吕绪帆"

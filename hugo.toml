@@ -7,6 +7,14 @@ languageCode = "zh-cn"
 defaultContentLanguage = "zh"
 hasCJKLanguage = true
 enableRobotsTXT = true
+# 既然不收录，就不生成 sitemap，避免它自己又成为发现入口
+disableKinds = ["sitemap"]
+
+# 本站不进搜索引擎：所有页面输出 noindex, nofollow（PaperMod 读页面的 robotsNoIndex 参数）
+# 2026-12-06 定：notes 是个人署名的手记，不参与商业获客，不提交 sitemap、不要收录
+[[cascade]]
+  [cascade.params]
+    robotsNoIndex = true
 
 # 首页每页显示的文章数
 [pagination]

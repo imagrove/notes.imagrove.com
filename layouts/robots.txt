@@ -1,0 +1,5 @@
+# 本站不进搜索引擎（2026-12-06 定）
+# 保留 allow-all 是有意的：页面上的 noindex 只有在爬虫能读到页面时才生效。
+# 不声明 Sitemap，因为本站已不生成 sitemap.xml。
+User-agent: *
+Disallow:
